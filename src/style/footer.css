@@ -1,0 +1,35 @@
+.footer {
+  background: #3e5eae;
+  height: 160px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.contact {
+  display: flex;
+  flex-direction: row;
+  margin-left: 50px;
+  margin-top: 5px;
+  align-content: space-around;
+  gap: 30px;
+  margin: auto;
+ 
+}
+
+.contact-title {
+  color:rgb(242, 248, 254);
+  font-size: 25px;
+  text-decoration: underline;
+
+}
+
+.contact-icons {
+  color: rgb(6, 37, 98);
+  font-size: 30px;
+  margin-top: 10px;
+}
+
+.about-us {
+  color:rgb(161, 170, 178);
+  margin-left: 30px;
+}

@@ -1,0 +1,33 @@
+.nav-link {
+  color: #280888 !important;
+ }
+ 
+ .navbar {
+   background: #e6eeff !important;
+   height: 100px;
+ }
+
+ .navbar-brand {
+   color: #092263;
+   font-weight: 1000 !important; 
+   font-size: 30px;
+ }
+
+.nav-link:hover {
+  background: rgb(78, 139, 192);
+  color: aliceblue;
+}
+
+.btn {
+  color: aliceblue;
+  background-color: #092263 !important;
+}
+
+.btn:hover {
+  background-color:  #b3ccff !important;
+  color: #092263 !important;
+} 
+
+.dropdown-item {
+  color: #2a15b3;
+}
