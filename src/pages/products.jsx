@@ -1,5 +1,5 @@
 import {useState , useEffect} from 'react';
-import TopNav from '../components/nav';
+import TopNav from '../components/nav.jsx';
 import Footer from '../components/footer.jsx';
 import ProductCard from '../components/card.jsx';
 import { useParams } from "react-router-dom";
@@ -13,7 +13,7 @@ function Products() {
     fetch(`https://dummyjson.com/products/category/${category}`)
       .then(res => res.json())
       .then(data => {setProducts(data);
-        
+
       });
 
   }, [category]);
@@ -23,7 +23,7 @@ function Products() {
     <TopNav />
     <div className="container-products">
     {products.products?.map((product) => (
-      <ProductCard thumbnail={product.thumbnail} alt={product.title} title={product.title} />
+      <ProductCard id={product.id} thumbnail={product.thumbnail} alt={product.title} title={product.title} />
     ))}
     </div>
     <Footer/>
